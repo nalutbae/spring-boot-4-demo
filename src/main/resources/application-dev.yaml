@@ -1,0 +1,20 @@
+# ─── Dev 프로파일: H2 메모리 DB ────────────────────────────────────────────
+# 개발 환경에서는 H2 인메모리 데이터베이스를 사용하여
+# 외부 DB 설치 없이 즉시 실행 가능.
+spring:
+  datasource:
+    url: jdbc:h2:mem:nalutbae
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+
+  h2:
+    console:
+      enabled: true
+      path: /h2-console
+      # Boot 3 비교: H2 콘솔 경로는 동일하나, Boot 4에서는
+      # 보안 기본값이 강화되어 별도 허용 설정 필요할 수 있음
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    show-sql: true

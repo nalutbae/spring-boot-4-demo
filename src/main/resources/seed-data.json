@@ -1,0 +1,133 @@
+{
+  "artists": [
+    {
+      "name": "BTS",
+      "bio": "방탄소년단. 2013년 데뷔한 대한민국 보이그룹으로, 빌보드 200 1위를 최초로 달성한 K-pop 아티스트. 전 세계적인 한류의 선구자.",
+      "country": "KR",
+      "albums": [
+        {
+          "title": "Map of the Soul: 7",
+          "releaseYear": 2020,
+          "genre": "K-pop",
+          "songs": [
+            { "title": "ON", "duration": 254, "trackNumber": 1 },
+            { "title": "Black Swan", "duration": 225, "trackNumber": 2 },
+            { "title": "Dionysus", "duration": 235, "trackNumber": 3 },
+            { "title": "Boy With Luv (feat. Halsey)", "duration": 230, "trackNumber": 4 },
+            { "title": "Moon", "duration": 213, "trackNumber": 5 }
+          ]
+        },
+        {
+          "title": "Love Yourself: Tear",
+          "releaseYear": 2018,
+          "genre": "K-pop",
+          "songs": [
+            { "title": "Fake Love", "duration": 253, "trackNumber": 1 },
+            { "title": "The Truth Untold (feat. Steve Aoki)", "duration": 234, "trackNumber": 2 },
+            { "title": "Singularity", "duration": 208, "trackNumber": 3 },
+            { "title": "Airplane pt.2", "duration": 204, "trackNumber": 4 },
+            { "title": "Anpanman", "duration": 208, "trackNumber": 5 }
+          ]
+        },
+        {
+          "title": "BE",
+          "releaseYear": 2020,
+          "genre": "K-pop",
+          "songs": [
+            { "title": "Life Goes On", "duration": 226, "trackNumber": 1 },
+            { "title": "Dynamite", "duration": 199, "trackNumber": 2 },
+            { "title": "Blue & Grey", "duration": 246, "trackNumber": 3 },
+            { "title": "Telepathy", "duration": 216, "trackNumber": 4 },
+            { "title": "Stay", "duration": 203, "trackNumber": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Adele",
+      "bio": "영국의 싱어송라이터. 21집으로 전 세계 3,100만 장 이상 판매. 그래미 16관 왕. 빌보드 핫 100 1위 싱글 다수 보유.",
+      "country": "GB",
+      "albums": [
+        {
+          "title": "21",
+          "releaseYear": 2011,
+          "genre": "Pop",
+          "songs": [
+            { "title": "Rolling in the Deep", "duration": 228, "trackNumber": 1 },
+            { "title": "Rumour Has It", "duration": 228, "trackNumber": 2 },
+            { "title": "Turning Tables", "duration": 242, "trackNumber": 3 },
+            { "title": "Set Fire to the Rain", "duration": 242, "trackNumber": 4 },
+            { "title": "Someone Like You", "duration": 285, "trackNumber": 5 }
+          ]
+        },
+        {
+          "title": "25",
+          "releaseYear": 2015,
+          "genre": "Pop",
+          "songs": [
+            { "title": "Hello", "duration": 295, "trackNumber": 1 },
+            { "title": "Send My Love (To Your New Lover)", "duration": 223, "trackNumber": 2 },
+            { "title": "I Miss You", "duration": 336, "trackNumber": 3 },
+            { "title": "When We Were Young", "duration": 292, "trackNumber": 4 },
+            { "title": "Water Under the Bridge", "duration": 238, "trackNumber": 5 }
+          ]
+        },
+        {
+          "title": "30",
+          "releaseYear": 2021,
+          "genre": "Pop",
+          "songs": [
+            { "title": "Strangers by Nature", "duration": 196, "trackNumber": 1 },
+            { "title": "Easy on Me", "duration": 224, "trackNumber": 2 },
+            { "title": "My Little Love", "duration": 296, "trackNumber": 3 },
+            { "title": "Oh My God", "duration": 229, "trackNumber": 4 },
+            { "title": "I Drink Wine", "duration": 363, "trackNumber": 5 }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IU",
+      "bio": "아이유(IU). 대한민국의 싱어송라이터이자 배우. 멜론 최다 스트리밍 기록 보유. '좋은 날', '밤편지', 'LILAC' 등 수많은 히트곡.",
+      "country": "KR",
+      "albums": [
+        {
+          "title": "Palette",
+          "releaseYear": 2017,
+          "genre": "K-pop",
+          "songs": [
+            { "title": "이름에게 (Dear Name)", "duration": 282, "trackNumber": 1 },
+            { "title": "팔레트 (Palette) (feat. G-Dragon)", "duration": 222, "trackNumber": 2 },
+            { "title": "사랑이 잘 (Love Ain't)", "duration": 213, "trackNumber": 3 },
+            { "title": "무릎 (Knees)", "duration": 241, "trackNumber": 4 },
+            { "title": "밤편지 (Through the Night)", "duration": 274, "trackNumber": 5 }
+          ]
+        },
+        {
+          "title": "LILAC",
+          "releaseYear": 2021,
+          "genre": "K-pop",
+          "songs": [
+            { "title": "라일락 (LILAC)", "duration": 213, "trackNumber": 1 },
+            { "title": "Flu (feat. DEAN)", "duration": 204, "trackNumber": 2 },
+            { "title": "Coin", "duration": 198, "trackNumber": 3 },
+            { "title": "봄 안녕 봄 (Hi Spring Bye Spring)", "duration": 235, "trackNumber": 4 },
+            { "title": " Celebrity", "duration": 200, "trackNumber": 5 }
+          ]
+        },
+        {
+          "title": "Love Poem",
+          "releaseYear": 2019,
+          "genre": "K-pop",
+          "songs": [
+            { "title": "unlucky", "duration": 208, "trackNumber": 1 },
+            { "title": "그 사람 (The Story Only I Didn't Know)", "duration": 253, "trackNumber": 2 },
+            { "title": "Blueming", "duration": 208, "trackNumber": 3 },
+            { "title": "시간의 바깥 (Above the Time)", "duration": 248, "trackNumber": 4 },
+            { "title": "Love Poem", "duration": 253, "trackNumber": 5 }
+          ]
+        }
+      ]
+    }
+  ]
+}

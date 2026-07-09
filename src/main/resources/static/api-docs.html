@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spring Boot 4 Demo — API Docs</title>
+    <!--
+        Scalar API 문서 UI (https://scalar.com)
+
+        Boot 3에서는 Swagger UI(springdoc-openapi-starter-webmvc-ui)가 기본이었으나,
+        Boot 4 데모에서는 더 현대적인 UI인 Scalar를 사용.
+
+        springdoc-openapi-starter-webmvc-scalar 의존성을 추가하면
+        /api/docs(scalar) 엔드포인트가 자동 생성되나,
+        여기서는 커스텀 HTML 페이지를 제공하여 API 버전관리 등
+        Boot 4 특징을 문서화에 반영.
+
+        OpenAPI 스펙은 springdoc-openapi가 /v3/api-docs에서 자동 생성.
+    -->
+    <script id="api-reference" data-url="/v3/api-docs"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@scalar/api-reference"></script>
+    <style>
+        body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+        scalar-api-reference { --scalar-font: inherit; }
+    </style>
+</head>
+<body>
+    <!--
+        Boot 4 특징 주석:
+
+        1. API 버전관리: X-API-Version 헤더로 버전 지정 (기본: 1, 지원: 1, 2)
+        2. @Retryable/@ConcurrencyLimit: Resilience가 코어에 내장
+        3. JSpecify Null Safety: @NonNull/@Nullable 표준
+        4. Virtual Threads: spring.threads.virtual.enabled=true
+        5. Jackson 3: 기본 JSON 처리
+        6. Jakarta EE 11: Servlet 6.1, JPA 3.2
+
+        Scalar UI에서 "Try it" → 헤더에 X-API-Version: 2 추가 시 V2 엔드포인트 테스트 가능.
+    -->
+</body>
+</html>

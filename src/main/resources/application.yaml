@@ -1,0 +1,45 @@
+spring:
+  application:
+    name: spring-boot-4-demo
+
+  # ─── Spring Boot 4: Virtual Threads 기본 지원 ─────────────────────────
+  # Boot 3에서는 spring.threads.virtual.enabled=true가 실험적(experimental)이었으나,
+  # Boot 4부터는 Java 21+ 환경에서 기본 권장 스레딩 모델이 됨.
+  # Tomcat/Jetty 핸들러가 가상 스레드를 사용하여 I/O 집약 앱의 처리량 향상.
+  threads:
+    virtual:
+      enabled: true
+
+  # ─── Spring Framework 7: 내장 API 버전관리 ────────────────────────────
+  # Boot 3에서는 URI 버전관리(/v1/, /v2/)를 수동으로 구현해야 했으나,
+  # Boot 4(Spring Framework 7)에서는 @GetMapping version 속성 + ApiVersionConfigurer로 내장 지원.
+  # 해더 기반 버전관리를 사용하며, 기본 버전은 1, 지원 버전은 1과 2.
+  mvc:
+    api-versioning:
+      use-header: X-API-Version
+      default-version: "1"
+      supported-versions: "1,2"
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false  # OSIV 비활성화 — 지연로딩 문제 방지
+
+# ─── Scalar API 문서 ──────────────────────────────────────────────────────
+# Boot 3에서는 Swagger UI가 기본이었으나, Boot 4 데모에서는
+# 더 현대적인 UI인 Scalar(https://scalar.com)를 사용.
+# springdoc-openapi와 연동하여 OpenAPI 스펙을 시각화.
+springdoc:
+  api-docs:
+    path: /api/docs/openapi
+  swagger-ui:
+    enabled: false  # Scalar 사용으로 Swagger UI 비활성화
+
+# Scalar API 문서 UI 경로 (기본값: /scalar)
+# /api/docs에서 접근하도록 변경
+scalar:
+  path: /api/docs
+
+logging:
+  level:
+    com.nalutbae.demo: DEBUG

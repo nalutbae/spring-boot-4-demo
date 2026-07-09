@@ -1,0 +1,24 @@
+# 테스트 프로파일 설정 - H2 메모리 DB 사용
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.H2Dialect
+    show-sql: true
+  # 테스트에서는 OAuth2 완전 비활성화
+  # SecurityConfig의 @ConditionalOnProperty 조건이 false가 되어
+  # oauth2SecurityFilterChain 빈이 생성되지 않음
+  autoconfigure:
+    exclude:
+      - org.springframework.boot.autoconfigure.security.oauth2.client.OAuth2ClientAutoConfiguration
+
+logging:
+  level:
+    com.nalutbae.demo: DEBUG
